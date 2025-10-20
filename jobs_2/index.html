@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form enctype="multipart/form-data" action="upload.php" method="post">
+      <div class="">
+        <label for="file_name">C каким именем сохранить файл на сервере</label>
+      </div>
+      <div>
+        <input class="text" type="text" name="file_name" id="file_name" />
+      </div>
+      <div>
+        <label for="content">Выберете файл</label>
+      </div>
+      <div>
+        <input type="file" name="content" id="content" />
+      </div>
+      <div>
+        <input type="submit" value="Отправить">
+      </div>
+    </form>
+  </body>
+</html>
